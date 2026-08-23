@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: aurelia-luxury
+    env: static
+    buildCommand: ""
+    staticPublishPath: .
